@@ -1,0 +1,4 @@
+*.sqlite*
+/storage
+/vendor
+/node_modules
